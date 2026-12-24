@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 640 760" role="img" aria-labelledby="t">
+  <title id="t">Multicheck. Know what to learn next.</title>
+  <defs>
+    <clipPath id="card"><rect width="632" height="760" rx="28"/></clipPath>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#C6C9CE"/><stop offset="1" stop-color="#5B5E65"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#DDE2EA" stop-opacity=".24"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <radialGradient id="disc" cx=".4" cy=".25" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <style>
+    text{font-family:Inter,"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI Variable Display","Segoe UI",Helvetica,Arial,sans-serif}
+    .arc{animation:arc 2.8s cubic-bezier(.3,0,.1,1) both}
+    .tick{stroke-dasharray:1;animation:tick .7s 2.3s ease-out both}
+    .bob{animation:bob 7s -3.5s ease-in-out infinite alternate}
+    .glow{animation:glow 7s -3.5s ease-in-out infinite alternate}
+    .orbit{transform-origin:316px 506px;animation:orbit 5.5s 2.8s cubic-bezier(.5,0,.5,1) infinite both}
+    @keyframes arc{from{stroke-dasharray:0 1}}
+    @keyframes tick{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    @keyframes bob{from{transform:translateY(8px)}to{transform:translateY(-12px)}}
+    @keyframes glow{from{opacity:.65}to{opacity:1}}
+    @keyframes orbit{0%{transform:rotate(0);opacity:0}12%{opacity:.95}80%{opacity:.95}100%{transform:rotate(276deg);opacity:0}}
+    @media (prefers-reduced-motion:reduce){.arc,.tick,.bob,.glow{animation:none}.orbit{display:none}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="632" height="760" fill="#000"/>
+    <ellipse class="glow" cx="316" cy="560" rx="330" ry="250" fill="url(#halo)"/>
+
+    <rect x="46" y="44" width="232" height="52" rx="26" fill="url(#pill)" stroke="url(#rim)" stroke-width="1.5"/>
+    <text x="162" y="79" font-size="25" font-weight="500" fill="#fff" text-anchor="middle">Education · Live</text>
+    <circle cx="560" cy="70" r="26" fill="url(#pill)" stroke="url(#rim)" stroke-width="1.5"/>
+    <path d="M551 79L569 61M555 61H569V75" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="45" y="184" font-size="66" font-weight="600" letter-spacing="-2.4" fill="#fff">Multicheck</text>
+    <text x="48" y="240" font-size="32" letter-spacing="-.4" fill="#A1A1A6">Know what to learn next.</text>
+
+    <g class="bob">
+      <g fill="none" stroke-linecap="round" transform="rotate(-90 316 506)">
+        <circle cx="316" cy="506" r="142" stroke="#fff" stroke-opacity=".09" stroke-width="30"/>
+        <circle class="arc" pathLength="1" stroke-dasharray=".78 1" cx="316" cy="506" r="142" stroke="#E6E9EE" stroke-opacity=".35" stroke-width="30" filter="url(#blur)"/>
+        <circle class="arc" pathLength="1" stroke-dasharray=".78 1" cx="316" cy="506" r="142" stroke="url(#ring)" stroke-width="30"/>
+      </g>
+      <g class="orbit"><circle cx="316" cy="364" r="13" fill="#fff" filter="url(#soft)"/></g>
+      <circle cx="316" cy="506" r="98" fill="url(#disc)" stroke="url(#rim)" stroke-width="1.8"/>
+      <path class="tick" pathLength="1" d="M274 510L303 539L360 478" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="630" height="758" rx="27" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+</svg>

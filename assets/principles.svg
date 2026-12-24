@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" role="img" aria-labelledby="t">
+  <title id="t">Deterministic before clever. Risk gates in code. Backtest before live.</title>
+  <defs>
+    <clipPath id="l"><rect x="72" y="196" width="1136" height="8"/><rect x="72" y="356" width="1136" height="8"/></clipPath>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    text{font-family:Inter,"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI Variable Display","Segoe UI",Helvetica,Arial,sans-serif}
+    .h{font-size:40px;font-weight:600;letter-spacing:-1.2px;fill:#fff}
+    .p{font-size:30px;letter-spacing:-.3px;fill:#A1A1A6}
+    .run{animation:run 8s ease-in-out infinite both}
+    @keyframes run{from{transform:translateX(-360px)}60%,to{transform:translateX(1280px)}}
+    @media (prefers-reduced-motion:reduce){.run{display:none}}
+  </style>
+  <rect width="1280" height="560" rx="28" fill="#000"/>
+  <path d="M72 200H1208M72 360H1208" stroke="#fff" stroke-opacity=".18" stroke-width="1.5"/>
+  <g clip-path="url(#l)"><rect class="run" y="199" width="360" height="2" fill="url(#g)"/><rect class="run" y="359" width="360" height="2" fill="url(#g)" style="animation-delay:1.2s"/></g>
+  <text class="h" x="72" y="134">Deterministic before clever</text>
+  <text class="p" x="700" y="112">A core you can replay beats</text>
+  <text class="p" x="700" y="152">a demo you can’t reproduce.</text>
+  <text class="h" x="72" y="294">Risk gates in code</text>
+  <text class="p" x="700" y="272">If a limit can be talked out of,</text>
+  <text class="p" x="700" y="312">it isn’t a limit.</text>
+  <text class="h" x="72" y="454">Backtest before live</text>
+  <text class="p" x="700" y="432">Assume overfit until</text>
+  <text class="p" x="700" y="472">proven otherwise.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-labelledby="t">
+  <title id="t">LiquidAI. Liquidity that manages itself.</title>
+  <defs>
+    <clipPath id="card"><rect width="632" height="760" rx="28"/></clipPath>
+    <clipPath id="orb"><circle cx="316" cy="506" r="158"/></clipPath>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#C6C9CE"/><stop offset="1" stop-color="#33363B"/></linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7D8087"/><stop offset="1" stop-color="#1C1E21"/></linearGradient>
+    <radialGradient id="glass"><stop offset=".72" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".32"/></radialGradient>
+    <radialGradient id="shade" cx=".36" cy=".28" r=".85"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#DDE2EA" stop-opacity=".24"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <style>
+    text{font-family:Inter,"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI Variable Display","Segoe UI",Helvetica,Arial,sans-serif}
+    .w1{animation:flow 7s linear infinite}.w2{animation:flow 11s linear infinite reverse}
+    .bob{animation:bob 7s ease-in-out infinite alternate}
+    .glow{animation:glow 7s ease-in-out infinite alternate}
+    @keyframes flow{to{transform:translateX(-320px)}}
+    @keyframes bob{from{transform:translateY(8px)}to{transform:translateY(-12px)}}
+    @keyframes glow{from{opacity:.65}to{opacity:1}}
+    @media (prefers-reduced-motion:reduce){.w1,.w2,.bob,.glow{animation:none}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="632" height="760" fill="#000"/>
+    <ellipse class="glow" cx="316" cy="570" rx="330" ry="250" fill="url(#halo)"/>
+
+    <rect x="46" y="44" width="220" height="52" rx="26" fill="url(#pill)" stroke="url(#rim)" stroke-width="1.5"/>
+    <text x="156" y="79" font-size="25" font-weight="500" fill="#fff" text-anchor="middle">DeFi · Testnet</text>
+    <circle cx="560" cy="70" r="26" fill="url(#pill)" stroke="url(#rim)" stroke-width="1.5"/>
+    <path d="M551 79L569 61M555 61H569V75" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="45" y="184" font-size="66" font-weight="600" letter-spacing="-2.4" fill="#fff">LiquidAI</text>
+    <text x="48" y="240" font-size="32" letter-spacing="-.4" fill="#A1A1A6">Liquidity that manages itself.</text>
+
+    <g class="bob">
+      <circle cx="316" cy="506" r="158" fill="#0A0B0C"/>
+      <g clip-path="url(#orb)">
+        <path class="w2" d="M-60 498q80 34 160 0t160 0 160 0 160 0 160 0 160 0V710H-60Z" fill="url(#back)"/>
+        <path class="w1" d="M-60 516q80-40 160 0t160 0 160 0 160 0 160 0 160 0V710H-60Z" fill="url(#liquid)"/>
+        <circle cx="316" cy="506" r="158" fill="url(#shade)"/>
+        <circle cx="316" cy="506" r="158" fill="url(#glass)"/>
+        <ellipse cx="260" cy="404" rx="64" ry="24" transform="rotate(-28 260 404)" fill="#fff" opacity=".5" filter="url(#soft)"/>
+      </g>
+      <circle cx="316" cy="506" r="157" fill="none" stroke="url(#rim)" stroke-width="2"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="630" height="758" rx="27" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+</svg>

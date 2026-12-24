@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 940" role="img" aria-labelledby="t d">
+  <title id="t">Ferry. I build software that runs itself.</title>
+  <desc id="d">A frosted glass product window with a silver price line, and a polished sphere drifting behind it.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1280" height="940" rx="28"/></clipPath>
+    <clipPath id="win"><rect x="72" y="472" width="1136" height="400" rx="32"/></clipPath>
+    <radialGradient id="ball" cx=".36" cy=".27" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".22" stop-color="#DCDEE2"/><stop offset=".55" stop-color="#7C7F86"/><stop offset=".85" stop-color="#25272B"/><stop offset="1" stop-color="#4A4D53"/></radialGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#DDE2EA" stop-opacity=".26"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <linearGradient id="silver" x1="0" x2="1"><stop offset="0" stop-color="#76797F"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#C9CCD1"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".3" stop-color="#fff" stop-opacity=".12"/><stop offset=".7" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+    <linearGradient id="tint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+    <linearGradient id="band" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="frost" filterUnits="userSpaceOnUse" x="0" y="300" width="1280" height="640"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+  <style>
+    text{font-family:Inter,"SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI Variable Display","Segoe UI",Helvetica,Arial,sans-serif}
+    .a{animation:a 16s ease-in-out infinite alternate}
+    .b{animation:b 21s ease-in-out infinite alternate}
+    .line{stroke-dasharray:1;animation:draw 3.2s cubic-bezier(.4,0,.1,1) both}
+    .spark{stroke-dasharray:.07 1.2;animation:spark 5s 3.2s linear infinite both}
+    .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3s ease-out infinite}
+    .sweep{animation:sweep 9s ease-in-out infinite}
+    @keyframes a{from{transform:translate(-50px,22px)}to{transform:translate(70px,-26px)}}
+    @keyframes b{from{transform:translate(0,0)}to{transform:translate(330px,-46px)}}
+    @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    @keyframes spark{from{stroke-dashoffset:.07}to{stroke-dashoffset:-1.05}}
+    @keyframes pulse{from{transform:scale(1);opacity:.6}to{transform:scale(4);opacity:0}}
+    @keyframes sweep{0%,25%{transform:translateX(-500px)}85%,100%{transform:translateX(1800px)}}
+    @media (prefers-reduced-motion:reduce){.a,.b,.line,.pulse{animation:none}.spark,.sweep{display:none}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="940" fill="#000"/>
+    <ellipse class="a" cx="1000" cy="470" rx="560" ry="330" fill="url(#halo)"/>
+    <circle class="a" cx="1010" cy="470" r="150" fill="url(#ball)"/>
+    <circle class="b" cx="250" cy="850" r="88" fill="url(#ball)"/>
+
+    <text x="72" y="104" font-size="30" font-weight="600" fill="#fff">Ferry</text>
+    <text x="1208" y="104" font-size="30" font-weight="500" fill="#C9CCD1" text-anchor="end">فری</text>
+    <text x="68" y="242" font-size="100" font-weight="600" letter-spacing="-4" fill="#fff">I build software</text>
+    <text x="68" y="350" font-size="100" font-weight="600" letter-spacing="-4" fill="#fff">that runs itself.</text>
+    <text x="72" y="416" font-size="33" letter-spacing="-.4" fill="#A1A1A6">Solo founder. DeFi, AI agents and learning tools.</text>
+
+    <g clip-path="url(#win)">
+      <rect x="72" y="472" width="1136" height="400" fill="#08090A"/>
+      <g filter="url(#frost)">
+        <circle class="a" cx="1010" cy="470" r="156" fill="url(#ball)"/>
+        <circle class="b" cx="250" cy="850" r="94" fill="url(#ball)"/>
+      </g>
+      <rect x="72" y="472" width="1136" height="400" fill="#08090A" opacity=".46"/>
+      <rect x="72" y="472" width="1136" height="400" fill="url(#tint)"/>
+      <path d="M848 472V872" stroke="#fff" stroke-opacity=".14"/>
+
+      <text x="112" y="536" font-size="27" font-weight="600" fill="#fff">LiquidAI</text>
+      <text x="238" y="536" font-size="27" fill="#A9ACB2">ETH / USDC</text>
+      <g stroke="#fff" stroke-opacity=".07"><path d="M72 590H848M72 670H848M72 750H848M72 830H848"/></g>
+      <rect x="72" y="630" width="776" height="160" fill="url(#band)"/>
+      <path d="M72 630H848M72 790H848" stroke="url(#silver)" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="3 7"/>
+      <path class="line" pathLength="1" d="M72 806C112 800 126 742 164 748S214 792 250 764 296 680 338 694 384 758 424 738 470 652 514 668 560 742 602 724 652 664 694 682 738 720 780 700" fill="none" stroke="url(#silver)" stroke-width="4.5" stroke-linecap="round"/>
+      <path class="spark" pathLength="1" d="M72 806C112 800 126 742 164 748S214 792 250 764 296 680 338 694 384 758 424 738 470 652 514 668 560 742 602 724 652 664 694 682 738 720 780 700" fill="none" stroke="#fff" stroke-width="8" stroke-opacity=".55" stroke-linecap="round"/>
+      <circle class="pulse" cx="780" cy="700" r="8" fill="#fff"/>
+      <circle cx="780" cy="700" r="8" fill="#fff"/>
+
+      <g font-size="26">
+        <text x="888" y="536" font-weight="600" fill="#fff">Strategy</text>
+        <g fill="#C4C7CC"><text x="888" y="610">Range</text><text x="888" y="678">Simulation</text><text x="888" y="746">Alerts</text><text x="888" y="814">Network</text></g>
+        <g fill="#fff" text-anchor="end"><text x="1172" y="610">Automated</text><text x="1172" y="678">Dry run</text><text x="1172" y="746">Telegram</text><text x="1172" y="814">Sepolia</text></g>
+      </g>
+      <path d="M888 634H1172M888 702H1172M888 770H1172" stroke="#fff" stroke-opacity=".13"/>
+      <g class="sweep"><rect x="-160" y="472" width="300" height="400" transform="skewX(-20)" fill="url(#sweep)"/></g>
+    </g>
+    <rect x="73" y="473" width="1134" height="398" rx="31" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+</svg>
